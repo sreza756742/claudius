@@ -7,6 +7,7 @@ const resources = document.querySelector('.resources-menu');
 const theme = document.querySelector('.theme-toggle');
 const dialog = document.querySelector('#info-dialog');
 const sections = new Set(['services', 'work', 'reviews', 'book', 'contact', 'faq']);
+const fragmentRoutes = document.querySelector('meta[name="forgeweb-routing"]')?.content === 'fragment';
 
 function setMenu(open) {
   menu.dataset.open = String(open);
@@ -61,6 +62,12 @@ function showSection(id, animate, focus = false) {
 }
 
 function showLocation() {
+  if (fragmentRoutes) {
+    const fragment = location.hash.slice(1);
+    if (fragment) showSection(fragment, false);
+    else scrollTo(0, 0);
+    return;
+  }
   const route = location.pathname.split('/').filter(Boolean)[0];
   if (location.hash) return;
   if (sections.has(route)) showSection(route, false);
@@ -81,13 +88,17 @@ document.addEventListener('click', (event) => {
   }
   if (dialog.open) dialog.close();
   setMenu(false);
-  if (location.pathname !== `/${id}` || location.hash) history.pushState(null, '', `/${id}`);
+  if (fragmentRoutes) {
+    if (location.hash !== `#${id}`) history.pushState(null, '', `#${id}`);
+  } else if (location.pathname !== `/${id}` || location.hash) {
+    history.pushState(null, '', `/${id}`);
+  }
   showSection(id, true, true);
 });
 
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.addEventListener('popstate', showLocation);
-if (location.pathname !== '/') document.fonts.ready.then(showLocation);
+if (fragmentRoutes || location.pathname !== '/') document.fonts.ready.then(showLocation);
 
 const information = {
   planning: ['Website planning checklist', 'Gather your service list, service area, photos, and business hours. Choose one next action for each page. If you want an inquiry form or booking flow, write down what your team needs before it can respond.'],
