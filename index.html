@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en" class="m-enter" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ForgeWeb builds websites, automates lead follow-up, and develops custom tools for service businesses.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#f1f1ef">
+  <meta property="og:title" content="ForgeWeb | Websites and automation for service businesses">
+  <meta property="og:description" content="Build the site, answer the lead, and make booking easier.">
+  <meta property="og:image" content="./media/home-hero.webp">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>ForgeWeb | Websites and automation for service businesses</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="announcement"><a href="#pipeline">See what happens to a new lead <span aria-hidden="true">↗</span></a></aside>
+  <header class="nav">
+    <div class="masthead wrap">
+      <a class="brand" href="/" aria-label="ForgeWeb home"><span class="brand-mark" aria-hidden="true"></span>ForgeWeb</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu <span aria-hidden="true">+</span></button>
+      <nav class="site-menu" id="site-menu" aria-label="Main navigation">
+        <a href="/services" data-section="services">Services</a>
+        <a href="/work" data-section="work">Work</a>
+        <a href="/reviews" data-section="reviews">Outcomes</a>
+        <button class="nav-link" type="button" data-info="cost">Pricing</button>
+        <details class="resources-menu">
+          <summary>Resources</summary>
+          <div class="resource-links">
+            <button type="button" data-info="planning">Website planning checklist</button>
+            <button type="button" data-info="search">Local search basics</button>
+            <button type="button" data-info="cost">What affects the cost?</button>
+            <a href="/faq" data-section="faq">Common questions</a>
+          </div>
+        </details>
+        <button type="button" class="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false"><span aria-hidden="true">◐</span></button>
+        <a class="button button-small" href="/book" data-section="book">Book a call <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="home-hero" aria-labelledby="headline" data-enter>
+      <div class="wrap home-hero-grid">
+        <div class="hero-text home-copy">
+          <p class="section-label">Websites for service businesses</p>
+          <h1 id="headline">Good websites.<br><span>Better follow-up.</span></h1>
+          <p class="home-summary">Get a website that brings in inquiries, then give every customer a clear next step with automated replies and booking.</p>
+          <div class="home-actions">
+            <a class="button" href="/contact" data-section="contact">Plan my website <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="/work" data-section="work">See the work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-preview app-frame" data-visual>
+          <div class="preview-toolbar"><span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Renovation website concept</span></div>
+          <div class="preview-site">
+            <img src="./media/home-hero.webp" alt="A renovated brick row house with a timber front door" width="1200" height="800" fetchpriority="high">
+            <div class="preview-copy"><span>ALDER HOUSE</span><strong>Make room<br>for better.</strong></div>
+          </div>
+          <div class="preview-flow" aria-label="Example inquiry flow">
+            <div><span class="preview-icon" aria-hidden="true">↘</span><span><strong>Inquiry received</strong><small>Kitchen renovation</small></span></div>
+            <div><span class="preview-icon" aria-hidden="true">✓</span><span><strong>Visit requested</strong><small>Friday afternoon</small></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles" aria-labelledby="principles-heading">
+      <div class="wrap">
+        <div class="section-heading principles-heading"><p class="section-label">How we build</p><h2 id="principles-heading">A site you can run.</h2></div>
+        <div class="principle-grid">
+          <div><h3>Fast by design</h3><p>Keep pages light and the main action easy to find.</p></div>
+          <div><h3>Ready for phones</h3><p>Make every service, form, and booking step work on a small screen.</p></div>
+          <div><h3>Easy to maintain</h3><p>Give your team a clear way to update content and request changes.</p></div>
+          <div><h3>Built to connect</h3><p>Send each inquiry to the tool your team already uses.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section voice-section" id="receptionist-demo" aria-labelledby="voice-heading">
+      <div class="wrap hero-layout voice-layout">
+        <div class="intro hero-text">
+          <p class="section-label">AI receptionist</p>
+          <h2 id="voice-heading" class="display-heading">Every call gets<br><span>a next step.</span></h2>
+          <p class="summary">Answer routine questions, take messages, and help callers book a time while you’re with a customer.</p>
+          <div class="actions">
+            <button class="call" id="call" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M6.2 3.7h2.7l1.6 4.5-2 1.5a13.3 13.3 0 0 0 5.9 5.9l1.5-2 4.4 1.6v2.7a2.3 2.3 0 0 1-2.5 2.3A16.6 16.6 0 0 1 3.9 6.2a2.3 2.3 0 0 1 2.3-2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Start demo call</span>
+            </button>
+            <p class="demo-note">8-second simulation. No microphone needed.</p>
+          </div>
+        </div>
+
+        <div class="studio app-frame" id="studio" data-state="ready" data-visual data-scene="receptionist">
+          <div class="studio-bar">
+            <div class="status" id="status" aria-live="polite"><i aria-hidden="true"></i><span>Ready</span></div>
+            <button class="motion" id="motion" type="button" aria-label="Pause animation" aria-pressed="false" title="Pause animation" hidden>
+              <svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17"><path class="pause-icon" d="M7 5v10m6-10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="play-icon" d="m7 5 8 5-8 5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="art" id="art" aria-hidden="true">
+            <img class="poster" src="./media/receptionist.webp" alt="" width="1000" height="750" loading="lazy">
+            <canvas id="receptionist" hidden></canvas>
+          </div>
+          <div class="transcript" aria-live="polite" aria-atomic="true">
+            <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <div class="transcript-copy"><p id="speaker">Call preview</p><p id="line">A customer would like to book a visit.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section build-section" id="build" aria-labelledby="build-heading">
+      <div class="wrap build-grid">
+        <div class="build-copy">
+          <p class="section-label">From brief to launch</p>
+          <h2 id="build-heading" class="display-heading">See the build<br>take shape.</h2>
+          <p>Start with the pages customers need. Review a working site before launch, then choose how you want to keep it current.</p>
+          <a class="text-link" href="/contact" data-section="contact">Talk through your project <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="build-demo app-frame" data-visual>
+          <div class="build-toolbar"><span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Build walkthrough</span><span id="build-progress">1 / 3</span></div>
+          <div class="build-preview" data-build-stage="plan" aria-hidden="true">
+            <div class="wire-header"><i></i><span></span><span></span></div>
+            <div class="wire-main"><div><i></i><i></i><i></i><b></b></div><div class="wire-image"><img src="./media/home-hero.webp" alt="" width="1200" height="800" loading="lazy"></div></div>
+            <div class="wire-cards"><i></i><i></i><i></i></div>
+            <video id="build-video" src="./media/build-walkthrough.mp4" preload="none" muted playsinline hidden></video>
+          </div>
+          <div class="build-controls">
+            <div class="build-steps" role="group" aria-label="Build step"><button type="button" data-build="plan" aria-pressed="true">Plan</button><button type="button" data-build="build" aria-pressed="false">Build</button><button type="button" data-build="review" aria-pressed="false">Review</button></div>
+            <button class="icon-button build-play" type="button" aria-label="Play walkthrough" aria-pressed="false">▶</button>
+          </div>
+          <p class="build-caption" id="build-caption" aria-live="polite">Choose the key pages and decide what a customer should do next.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section automation" id="pipeline" aria-labelledby="pipeline-heading">
+      <div class="wrap pipeline-grid">
+        <div class="pipeline-copy">
+          <p class="section-label">Lead follow-up</p>
+          <h2 id="pipeline-heading" class="display-heading">Follow up while<br>you’re on the job.</h2>
+          <p>Compare what happens when a lead sits in an inbox and when the customer gets a reply right away.</p>
+          <a class="text-link" href="/services" data-section="services">Explore automation <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="pipeline-panel app-frame" data-visual>
+          <div class="pipeline-toolbar"><strong>Lead simulator</strong><div class="segment" role="group" aria-label="Follow-up mode"><button type="button" data-mode="manual" aria-pressed="false">Manual</button><button type="button" data-mode="auto" aria-pressed="true">Automated</button></div></div>
+          <ol class="pipeline-steps" aria-label="Lead progress">
+            <li data-step="0"><span aria-hidden="true">1</span><strong>Inquiry</strong><small>Received</small></li>
+            <li data-step="1"><span aria-hidden="true">2</span><strong>Reply</strong><small>Customer contacted</small></li>
+            <li data-step="2"><span aria-hidden="true">3</span><strong>Booking</strong><small>Time selected</small></li>
+            <li data-step="3"><span aria-hidden="true">4</span><strong>Job</strong><small>Confirmed</small></li>
+          </ol>
+          <div class="range-row"><label for="job-value">Value per job</label><output id="job-display" for="job-value">$1,500</output><input id="job-value" type="range" min="500" max="5000" step="250" value="1500"></div>
+          <div class="pipeline-result"><div><small>Booked in demo</small><strong id="pipeline-won">$0</strong></div><div><small>Missed in demo</small><strong id="pipeline-lost">$0</strong></div><button class="button button-small" id="send-lead" type="button">Send a lead <span aria-hidden="true">↗</span></button></div>
+          <p id="pipeline-message" aria-live="polite">Choose a mode and send a sample inquiry.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-heading">
+      <div class="wrap">
+        <div class="section-heading"><p class="section-label">Services</p><h2 id="services-heading" class="display-heading">From first click to booked job.</h2></div>
+        <div class="service-suite">
+          <div class="service-picker">
+            <div class="service-tabs" role="tablist" aria-label="ForgeWeb services">
+              <button type="button" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true">Websites</button>
+              <button type="button" role="tab" id="tab-automation" aria-controls="panel-automation" aria-selected="false" tabindex="-1">Automation</button>
+              <button type="button" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">Custom tools</button>
+            </div>
+            <div class="service-panel" role="tabpanel" id="panel-web" aria-labelledby="tab-web"><h3>Give customers a clear way to hire you.</h3><p>Build a fast, mobile-friendly site around your services and the questions customers ask before they contact you.</p><a class="text-link" href="/contact" data-section="contact" data-service="Website">Plan a website <span aria-hidden="true">↗</span></a></div>
+            <div class="service-panel" role="tabpanel" id="panel-automation" aria-labelledby="tab-automation" hidden><h3>Keep leads moving while you work.</h3><p>Send timely replies, reminders, and follow-ups from the systems your team already checks.</p><a class="text-link" href="/contact" data-section="contact" data-service="Automation">Plan an automation <span aria-hidden="true">↗</span></a></div>
+            <div class="service-panel" role="tabpanel" id="panel-tools" aria-labelledby="tab-tools" hidden><h3>Build the tool your workflow needs.</h3><p>Connect quoting, scheduling, or customer records with a tool your team can learn and own.</p><a class="text-link" href="/contact" data-section="contact" data-service="Custom tool">Discuss a custom tool <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="journey app-frame" data-visual>
+            <h3>How a lead moves through the site</h3>
+            <ol class="journey-steps">
+              <li><button type="button" data-journey="find" aria-pressed="true"><span>Find you</span><b aria-hidden="true">↗</b></button></li>
+              <li><button type="button" data-journey="ask" aria-pressed="false"><span>Ask a question</span><b aria-hidden="true">↗</b></button></li>
+              <li><button type="button" data-journey="answer" aria-pressed="false"><span>Get a reply</span><b aria-hidden="true">↗</b></button></li>
+              <li><button type="button" data-journey="book" aria-pressed="false"><span>Book a time</span><b aria-hidden="true">↗</b></button></li>
+            </ol>
+            <p id="journey-note" aria-live="polite">A local search leads a customer to the right service page.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="section-heading work-heading"><div><p class="section-label">Selected concepts</p><h2 id="work-heading" class="display-heading">Websites at work.</h2></div><div class="carousel-controls" aria-label="Portfolio controls"><button class="icon-button" type="button" data-work-step="-1" aria-label="Previous project">←</button><button class="icon-button" type="button" data-work-step="1" aria-label="Next project">→</button></div></div>
+        <div class="work-track" tabindex="0" role="region" aria-label="Concept portfolio">
+          <article class="work-card"><button class="work-open" type="button" data-info="alder"><div class="work-image"><img src="./media/work-alder.webp" alt="Sunlit oak staircase in a renovated home" width="600" height="660" loading="lazy"></div><div class="work-meta"><span><small>Renovation concept</small><strong>Alder House</strong></span><span aria-hidden="true">↗</span></div></button></article>
+          <article class="work-card"><button class="work-open" type="button" data-info="northline"><div class="work-image"><img src="./media/work-northline.webp" alt="Commercial van outside a warehouse loading bay" width="600" height="660" loading="lazy"></div><div class="work-meta"><span><small>Logistics concept</small><strong>Northline</strong></span><span aria-hidden="true">↗</span></div></button></article>
+          <article class="work-card"><button class="work-open" type="button" data-info="fieldwork"><div class="work-image"><img src="./media/work-fieldwork.webp" alt="Chairs beside the windows of a modern barbershop" width="600" height="660" loading="lazy"></div><div class="work-meta"><span><small>Booking concept</small><strong>Fieldwork Barber</strong></span><span aria-hidden="true">↗</span></div></button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section outcomes" id="reviews" aria-labelledby="outcomes-heading">
+      <div class="wrap outcomes-grid">
+        <div><p class="section-label">For busy teams</p><h2 id="outcomes-heading" class="display-heading">Less time chasing.<br>More time working.</h2></div>
+        <dl class="outcome-list">
+          <div><dt>Crews on site</dt><dd>Collect the job address and project details while the crew is working.</dd></div>
+          <div><dt>Appointment businesses</dt><dd>Show available times and give customers a reminder before their visit.</dd></div>
+          <div><dt>Owners managing the inbox</dt><dd>Put new inquiries and their next steps in one place.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section booking" id="book" aria-labelledby="book-heading">
+      <div class="wrap">
+        <div class="section-heading"><p class="section-label">Plan a project</p><h2 id="book-heading" class="display-heading">Book a discovery call.</h2><p>Pick a sample time for a 20-minute conversation. This preview uses demo availability in Eastern time.</p></div>
+        <div class="booking-grid">
+          <div class="area" data-visual>
+            <div class="area-visual">
+              <div id="service-map" class="location-map" aria-hidden="true"></div>
+              <img class="map-poster" src="./media/service-area.svg" alt="Map of the Great Lakes and St. Lawrence River between Toronto and Montréal" width="640" height="480" loading="lazy">
+            </div>
+            <div class="area-details"><h3>Service areas</h3><div class="area-controls" role="group" aria-label="Select a city"><button type="button" data-city="toronto" aria-pressed="true">Toronto &amp; GTA</button><button type="button" data-city="montreal" aria-pressed="false">Montréal</button></div><p id="area-note" aria-live="polite">Toronto and the Greater Toronto Area · Eastern time</p></div>
+          </div>
+          <form id="booking-form" class="form-card booking-form">
+            <div id="booking-inputs">
+              <div class="calendar-head"><h3 id="calendar-month" aria-live="polite"></h3><div><button class="icon-button" type="button" data-month-step="-1" aria-label="Previous month">←</button><button class="icon-button" type="button" data-month-step="1" aria-label="Next month">→</button></div></div>
+              <div class="calendar-week" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+              <div class="calendar-days" aria-label="Available dates" id="calendar-days"></div>
+              <p class="form-hint" id="slot-heading">Choose a weekday to see sample times.</p>
+              <div class="slots" id="booking-slots" role="group" aria-label="Available times"></div>
+              <div class="booking-details" id="booking-details" hidden><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label><button class="button" type="submit">Confirm demo time</button></div>
+            </div>
+            <div id="booking-confirmation" class="confirmation" tabindex="-1" hidden><span aria-hidden="true">✓</span><h3>Demo time reserved.</h3><p id="booking-receipt"></p><button type="button" data-reset-booking class="button button-outline">Choose a different time</button></div>
+            <p class="form-hint" id="booking-error" role="alert"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section inquiry" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap inquiry-grid">
+        <div class="inquiry-copy"><p class="section-label">Prefer to write?</p><h2 id="contact-heading" class="display-heading">Tell us what<br>you’re building.</h2><p>Share what you need and where you are in the process. The preview confirms your details here on the page.</p><div class="inquiry-art" aria-hidden="true"><span></span><span></span><span></span></div></div>
+        <form id="inquiry-form" class="form-card inquiry-form">
+          <div id="inquiry-inputs">
+            <div class="field-row"><label>Name<input name="name" autocomplete="name" required></label><label>Work email<input name="email" type="email" autocomplete="email" required></label></div>
+            <fieldset><legend>What do you need?</legend><div class="checks"><label><input name="service" value="Website" type="checkbox"> Website</label><label><input name="service" value="Automation" type="checkbox"> Automation</label><label><input name="service" value="Custom tool" type="checkbox"> Custom tool</label><label><input name="service" value="Site care" type="checkbox"> Site care</label></div></fieldset>
+            <fieldset><legend>What’s ready to share?</legend><div class="checks"><label><input name="ready" value="Photos" type="checkbox"> Photos</label><label><input name="ready" value="Logo" type="checkbox"> Logo</label><label><input name="ready" value="Service list" type="checkbox"> Service list</label></div></fieldset>
+            <label>Project details<textarea name="message" rows="4" maxlength="2000" placeholder="Tell us what you’d like the site or tool to do." required></textarea></label>
+            <label class="consent"><input type="checkbox" name="consent" required> <span>I understand this is a local demo. My details stay on this page.</span></label>
+            <button class="button" type="submit">Preview my inquiry <span aria-hidden="true">↗</span></button>
+          </div>
+          <div id="inquiry-confirmation" class="confirmation" tabindex="-1" hidden><span aria-hidden="true">✓</span><h3>Inquiry preview ready.</h3><p id="inquiry-receipt"></p><button class="button button-outline" data-reset-inquiry type="button">Edit my inquiry</button></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap faq-grid">
+        <div><p class="section-label">Questions</p><h2 id="faq-heading" class="display-heading">What to know<br>before we start.</h2></div>
+        <div class="faq-list">
+          <details><summary>What will my website cost?</summary><p>The scope depends on the number of pages, the content you already have, and the systems the site needs to connect to. A discovery call gives us enough information to put together a quote.</p></details>
+          <details><summary>How long does a build take?</summary><p>Once the scope and content are clear, we agree on a review date and a launch date. A simple site and a custom booking workflow need different amounts of time.</p></details>
+          <details><summary>Can you work with my existing website?</summary><p>Yes. We can review what you have and decide whether improving the current pages or starting with a new build makes sense.</p></details>
+          <details><summary>What happens after launch?</summary><p>We walk you through the handoff, show you how to request updates, and explain hosting, backups, and ongoing care before you choose a plan.</p></details>
+          <details><summary>Can you connect my calendar or CRM?</summary><p>We review the tools you already use. Where an integration is available, we can connect forms, booking, and follow-up to your existing workflow.</p></details>
+          <details><summary>What can the receptionist do?</summary><p>It can answer routine questions, take a name and message, and pass along a booking request. Your team sets the hours, policies, and escalation rules.</p></details>
+          <details><summary>Will the site be ready for local search?</summary><p>We structure pages around your services and service areas, write meaningful page titles, and give each important page a clear purpose.</p></details>
+          <details><summary>Can the site have English and French pages?</summary><p>Yes. We plan the page structure for both languages and agree on who supplies and reviews the translated content.</p></details>
+          <details><summary>What should I bring to a discovery call?</summary><p>Your current site, your key services, and a few examples of the inquiries you want are plenty to get started.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-layout"><div><a class="brand footer-brand" href="/" aria-label="ForgeWeb home"><span class="brand-mark" aria-hidden="true"></span>ForgeWeb</a><p>Websites and automation for service businesses.</p></div><nav aria-label="Footer navigation"><a href="/services" data-section="services">Services</a><a href="/work" data-section="work">Work</a><a href="/book" data-section="book">Book</a><a href="/contact" data-section="contact">Contact</a><button type="button" data-info="privacy">Privacy in this demo</button></nav></div>
+  </footer>
+  <dialog id="info-dialog" aria-labelledby="info-heading"><div class="dialog-inner"><button class="icon-button dialog-close" type="button" aria-label="Close dialog">×</button><h2 id="info-heading"></h2><p id="info-copy"></p><a class="button" href="/contact" data-section="contact">Discuss a project <span aria-hidden="true">↗</span></a></div></dialog>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "files": [
+        "home-hero.webp"
+      ],
+      "method": "Built-in ImageGen",
+      "prompt": "Photorealistic-natural, premium editorial architecture photograph for the visual inside a service-business website mockup. A beautifully proportioned modest contemporary Toronto row house, renovated taupe brick and pale cedar door, viewed square on with a slight angle from the sidewalk, one tree near right edge, direct late-afternoon autumn sunlight, hard shadows, deep pine greens and warm ochre. Architectural magazine realism with natural lens texture, considered clean composition and a readable dark area on the left for overlaying live UI from the website. No words, no graphic overlays, no logos, no signs, no border. Wide landscape 3:2 crop. The property is fictional."
+    },
+    {
+      "files": [
+        "work-alder.webp",
+        "work-northline.webp",
+        "work-fieldwork.webp"
+      ],
+      "method": "Built-in ImageGen",
+      "prompt": "Photorealistic-natural, a coherent image contact sheet for an agency’s fictitious concept portfolio. EXACTLY three equal vertical panels, edge to edge, no margin and no gutter, landscape 3:2 overall. LEFT THIRD a bright refined timber staircase and natural oak panelling in a modern custom home, sun stripe, warm honey tones. MIDDLE THIRD a light commercial van backed into a modern clean warehouse loading bay, cool slate-blue exterior and late afternoon natural light, no visible logos. RIGHT THIRD a contemporary independent barbershop interior, leather chairs near a blue-grey window, chrome details, understated wood and warm natural light. All realistically photographed, strong distinct colour stories, matching soft contrast, no people necessary. No letters, writing, watermarks, titles, logos, UI, or divisions other than the three hard straight boundaries at exactly 1/3 and 2/3."
+    }
+  ],
+  "map": {
+    "files": [
+      "service-area.geojson",
+      "service-area.svg"
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-lakes/",
+    "license": "Public domain",
+    "notes": "Lake polygons clipped to the Great Lakes and St. Lawrence region. Location points and styling are local."
+  },
+  "build-walkthrough.mp4": "Encoded from three original ForgeWeb interface states rendered in Chrome.",
+  "receptionist.webp": "Rendered from the original ForgeWeb Three.js model."
+}
